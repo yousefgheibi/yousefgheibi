@@ -25,7 +25,7 @@ Software Engineer with over 5 years of professional experience in Front-End deve
 
 - 💬 Ask me about anything, I am happy to help;
 - 📫 How to reach me: gheibiyousef2000@gmail.com;
-- 📝 [resume](https://drive.google.com/file/d/18-6ucft7bmbHC0whFbcQ4n_UlLSOfvdX/view?usp=sharing)
+- 📝 [resume](https://yousefgheibi.ir/assets/yousef-gheibi-main.pdf)
 
 </br>
 
