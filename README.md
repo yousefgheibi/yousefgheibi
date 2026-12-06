@@ -15,7 +15,12 @@ Here are some ideas to get you started:
 
 **Hi there, I'm Yousef Gheibi**
 
-Software Engineer with over 5 years of professional experience in Front-End development, specializing in Angular and building scalable web applications. Strong foundation in software engineering principles, clean code, and maintainable architecture. Recently expanded expertise into Back-End development using Node.js and NestJS, with hands-on experience in building RESTful APIs and working with databases. Passionate about full-stack development and building reliable, high-quality software solutions.
+Software Engineer with 5+ years of professional experience in frontend development, specializing
+in Angular and TypeScript, with hands-on experience in backend development using Node.js,
+NestJS, Express.js, Prisma, and SQL databases. Experienced in building scalable web
+applications, developing RESTful APIs, implementing maintainable software architectures, and
+optimizing application performance. Familiar with Docker and modern software development
+practices, with a strong focus on clean code, testing, and continuous learning.
   
 </br>
 
